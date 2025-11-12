@@ -113,3 +113,10 @@ Factorial implemented using loops and accumulation
 Expected Output
 ----------------
 When executed with ./lox testCases.txt, the output should be testOutputLog.txt
+
+Credits
+-------
+Based on the book *Crafting Interpreters* by Robert Nystrom.  
+Completed as part of CS 403: Programming Languages (Fall 2025).  
+Instructor: Dr. Yessick  
+Author: Daniel Igbokwe
