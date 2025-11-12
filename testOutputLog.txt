@@ -1,0 +1,56 @@
+=== Arithmetic & String Tests ===
+5
+25
+Lox is fun!
+true
+false
+true
+true
+true
+=== Variables & Reassignment ===
+10
+20
+25
+=== Scope & Shadowing ===
+inner
+outer
+=== If / Else ===
+even
+=== While Loop ===
+small
+small
+medium
+medium
+large
+large
+All done!
+=== For Loop ===
+3
+2
+1
+Lift off!
+=== Logical Operators ===
+false
+true
+false
+=== Functions ===
+Hello, Daniel!
+25
+15
+=== Recursion (fib) ===
+55
+=== Closures ===
+1
+2
+1
+=== Nested Functions ===
+outer msg
+=== Multiple Returns ===
+negative
+zero
+positive
+=== Native Function clock() ===
+1762968047.890384
+=== Integration: factorial with loop ===
+720
+=== END OF TEST ===

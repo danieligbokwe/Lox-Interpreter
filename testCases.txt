@@ -1,0 +1,135 @@
+print "=== Arithmetic & String Tests ===";
+print 1 + 2 * 3 - 4 / 2;
+print (3 + 2) * (8 - 3);
+print "Lox " + "is " + "fun!";
+print true;
+print false;
+print !false;
+print 5 > 3 and 2 < 10;
+print (5 > 3) or (2 > 10);
+
+print "=== Variables & Reassignment ===";
+var a = 10;
+var b = a * 2;
+print a;
+print b;
+a = b + 5;
+print a;
+
+print "=== Scope & Shadowing ===";
+var value = "outer";
+{
+  var value = "inner";
+  print value;
+}
+print value;
+
+print "=== If / Else ===";
+var n = 4;
+if ((n / 2) * 2 == n) {
+  print "even";
+} else {
+  print "odd";
+}
+
+print "=== While Loop ===";
+var n = 1;
+while (n <= 6) {
+  if (n < 3) {
+    print "small";
+  } else if (n < 5) {
+    print "medium";
+  } else {
+    print "large";
+  }
+  n = n + 1;
+}
+print "All done!";
+
+print "=== For Loop ===";
+for (var i = 3; i > 0; i = i - 1) {
+  print i;
+}
+print "Lift off!";
+
+print "=== Logical Operators ===";
+print true and false;
+print false or true;
+print !true;
+
+print "=== Functions ===";
+fun greet(name) {
+  print "Hello, " + name + "!";
+}
+greet("Daniel");
+
+fun square(x) {
+  return x * x;
+}
+print square(5);
+
+fun makeAdder(x) {
+  fun addTo(y) {
+    return x + y;
+  }
+  return addTo;
+}
+var add10 = makeAdder(10);
+print add10(5);
+
+print "=== Recursion (fib) ===";
+fun fib(n) {
+  if (n <= 1) return n;
+  return fib(n - 1) + fib(n - 2);
+}
+print fib(10);
+
+print "=== Closures ===";
+fun makeCounter() {
+  var count = 0;
+  fun inc() {
+    count = count + 1;
+    print count;
+  }
+  return inc;
+}
+var counterA = makeCounter();
+counterA();
+counterA();
+var counterB = makeCounter();
+counterB();
+
+print "=== Nested Functions ===";
+fun outer() {
+  var message = "outer msg";
+  fun inner() {
+    print message;
+  }
+  inner();
+}
+outer();
+
+print "=== Multiple Returns ===";
+fun classify(num) {
+  if (num < 0) return "negative";
+  if (num == 0) return "zero";
+  return "positive";
+}
+print classify(-3);
+print classify(0);
+print classify(5);
+
+print "=== Native Function clock() ===";
+print clock();
+
+print "=== Integration: factorial with loop ===";
+fun factorial(n) {
+  var result = 1;
+  for (var i = 1; i <= n; i = i + 1) {
+    result = result * i;
+  }
+  return result;
+}
+print factorial(6);
+
+print "=== END OF TEST ===";
